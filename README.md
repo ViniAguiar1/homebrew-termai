@@ -10,6 +10,13 @@ brew tap viniaguiar1/termai
 brew install --cask termai
 ```
 
+If Homebrew refuses with "untrusted tap" (a security check for third-party
+taps), trust it once:
+
+```bash
+brew trust viniaguiar1/termai
+```
+
 ## Update
 
 ```bash
