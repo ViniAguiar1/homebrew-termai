@@ -11,7 +11,7 @@
 #   brew upgrade --cask termai
 cask "termai" do
   version "0.1.0"
-  sha256 :no_check # replaced with the real DMG sha256 by the release workflow
+  sha256 "e26e4b6628a00f7852fbfd860e1f828cc1124fd2341619dfa889453039111b07"
 
   url "https://github.com/ViniAguiar1/termai/releases/download/v#{version}/termAI-#{version}-macos-arm64.dmg"
   name "termAI"
